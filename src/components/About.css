@@ -1,0 +1,94 @@
+
+/* Add this CSS to About.css */
+.about {
+    text-align: center;
+    padding: 50px;
+    background: linear-gradient(to right, #141e30, #243b55);
+    color: white;
+  }
+  
+  .about-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 255, 255, 0.5);
+  }
+  
+  .about-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    box-shadow: 0px 0px 15px rgba(0, 255, 255, 0.5);
+    object-fit: cover;
+  }
+  
+  .about-text {
+    text-align: left;
+    max-width: 500px;
+  }
+  
+  .timeline {
+    margin-top: 50px;
+    padding: 20px;
+  }
+  
+  .timeline h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  
+  .timeline-item {
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    box-shadow: 0px 0px 10px rgba(0, 255, 255, 0.3);
+    transition: transform 0.3s ease;
+  }
+  
+  .timeline-item:hover {
+    transform: scale(1.05);
+  }
+  
+  .timeline-icon img {
+    width: 50px;
+    height: 50px;
+    margin-right: 15px;
+  }
+  
+  .timeline-year {
+    font-weight: bold;
+    color: #00f2fe;
+  }
+
+
+/* Add this CSS to About.css */
+#tsparticles {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+  }
+  
+  .about {
+    text-align: center;
+    padding: 50px;
+    background: transparent;
+    color: white;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .timeline-icon-img {
+    width: 70px;
+    height: 70px;
+  }
+  
